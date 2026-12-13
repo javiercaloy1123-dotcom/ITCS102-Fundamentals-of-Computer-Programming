@@ -1,3 +1,4 @@
+
 #variables
 #int
 
@@ -24,5 +25,26 @@ isHandsome = False
 isFat = False
 isGood = True
 
-print(f"my name is {name}")
- 
+
+print("Age:", age)
+print("Year:", year)
+print("Height:", height)
+print("Ears:", ears)
+
+
+print("Weight:", weight)
+print("Calories:", calories)
+print("Degree:", degree)
+print("Blood sugar:", bloodsugar)
+
+
+print("My name is", name)
+print("Surname:", surname)
+print("Father:", father)
+print("Dog:", dog)
+
+
+print("Is tall:", isTall)
+print("Is handsome:", isHandsome)
+print("Is fat:", isFat)
+print("Is good:", isGood)
